@@ -15,14 +15,14 @@ https://github.com/venture-anime/anime-background-gan-hf-space
 ### Requirements
 
 - Unix-based OS
-- `python 3.9.9` (other 3.x versions may work as well)
+- `python 3.12`
   - NOTE: This also works with M1 Macbooks
 - `wget` (`brew install wget`) (if you don't have it)
 - (optional, will default to CPU if no GPU/CUDA detected) NVIDIA GPU
 
 ### Setup
 
-1. `pip install -r requirements.txt`
+1. `pip install -r requirements.txt` (development tools are in `requirements_dev.txt`)
 1. Download the pretrained models with `sh pretrained_model/download_pth.sh`
 
 ### Running
